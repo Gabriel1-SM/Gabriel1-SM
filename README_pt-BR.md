@@ -52,26 +52,7 @@ Desenvolvedor Full-Stack com experiência prática em desenvolvimento web e mobi
 
 ---
 
-## 🌟 Projetos em Destaque
-
-### 💰 [PlanGet - Gerenciador Financeiro](https://github.com/Gabriel1-SM/PlanGet)
-Sistema web para controle de finanças pessoais desenvolvido com HTML, CSS, JavaScript e PHP.
-- Gerenciamento de receitas e despesas
-- Relatórios financeiros
-- Interface responsiva e intuitiva
-
-### 📋 [Gerenciador de Projetos](https://github.com/Gabriel1-SM/Gerenciador-de-Projetos)
-Aplicativo mobile desenvolvido em Flutter/Dart para gestão de projetos acadêmicos.
-- CRUD completo de projetos
-- Interface moderna e fluida
-- Versão dockerizada disponível
-
-### 🔧 [Tasks POO](https://github.com/Gabriel1-SM/tasks-poo)
-Sistema de gerenciamento de tarefas em PHP com foco em Programação Orientada a Objetos.
-- Aplicação de conceitos de POO
-- Código limpo e organizado
-- Padrões de projeto
-
+## 🌟 Projetos em Destaques...
 ---
 
 ## 💼 Experiência Profissional
