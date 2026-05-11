@@ -53,26 +53,7 @@ Full-Stack Developer with hands-on experience in web and mobile development, wor
 ![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=for-the-badge&logo=joomla&logoColor=white)
 
 ---
-## 🌟 Featured Projects
-
-### 💰 [PlanGet - Financial Manager](https://github.com/Gabriel1-SM/PlanGet)
-Web system for personal finance control built with HTML, CSS, JavaScript, and PHP.
-- Income and expense management
-- Financial reports
-- Responsive and intuitive interface
-
-### 📋 [Project Manager](https://github.com/Gabriel1-SM/Gerenciador-de-Projetos)
-Mobile application developed in Flutter/Dart for managing academic projects.
-- Complete CRUD operations
-- Modern and fluid interface
-- Dockerized version available
-
-### 🔧 [Tasks POO](https://github.com/Gabriel1-SM/tasks-poo)
-Task management system in PHP focused on Object-Oriented Programming.
-- Application of OOP concepts
-- Clean and organized code
-- Design patterns implementation
-
+## 🌟 Featured Projects...
 ---
 
 ## 💼 Work Experience
